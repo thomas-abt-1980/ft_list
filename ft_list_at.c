@@ -6,13 +6,13 @@
 /*   By: tabt <tabt@learner.42.tech>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 09:18:11 by tabt              #+#    #+#             */
-/*   Updated: 2026/12/07 09:31:56 by tabt             ###   ########.fr       */
+/*   Updated: 2026/12/07 12:38:06 by tabt             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_list.h"
 
-Chapter 11
+/* Chapter 11
 Exercice 7: ft_list_at
 Exercise: 7
 ft_list_at
@@ -22,7 +22,7 @@ Authorized: None
 • Create the function ft_list_at which returns the Nth element of the list, 
 	knowing that the first element of the list is when nbr equal 0.
 • In case of error, it should return a null pointer.
-Prototype:
+Prototype: */
 
 t_list *ft_list_at(t_list *begin_list, unsigned int nbr)
 {

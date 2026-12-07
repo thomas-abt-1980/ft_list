@@ -6,13 +6,13 @@
 /*   By: tabt <tabt@learner.42.tech>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 10:04:06 by tabt              #+#    #+#             */
-/*   Updated: 2026/12/07 10:17:22 by tabt             ###   ########.fr       */
+/*   Updated: 2026/12/07 12:37:52 by tabt             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_list.h"
 
-Chapter 13
+/* Chapter 13
 Exercice 9: ft_list_foreach
 Exercise: 9
 ft_list_foreach
@@ -26,7 +26,7 @@ Prototype:
 void ft_list_foreach(t_list *begin_list, void (*f)(void *));
 • The function pointed by f will be used as follows :
 Usage:
-(*f)(list_ptr->data);
+(*f)(list_ptr->data); */
 
 void	ft_list_foreach(t_list *begin_list, void (*f)(void *))
 {
